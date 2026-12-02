@@ -1,0 +1,8 @@
+
+GoogLeNet - Top 5 Predictions
+----------------------------------------
+Samoyed: 93.78%
+Pomeranian: 0.83%
+Great Pyrenees: 0.56%
+Arctic fox: 0.55%
+white wolf: 0.47%
