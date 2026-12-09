@@ -7,8 +7,9 @@ This repository documents my journey of learning Computer Vision through theoret
 ## Current Status
 
 ** Phase 3 - Deep Learning Architectures
-- Started Phase 3 - Efficient Net (Remaining 40% left)
+- Started Phase 3 - Efficient Net (Completed 80% and Remaining 20% left)
 - Next : U-Net
+
 ## Learning Roadmap
 
 ### Phase 1 – Computer Vision Fundamentals
