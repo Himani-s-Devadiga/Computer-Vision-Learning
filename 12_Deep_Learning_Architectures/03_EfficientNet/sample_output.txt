@@ -1,0 +1,10 @@
+EfficientNet-B0 Image Classification
+===================================
+
+Top 5 Predictions:
+----------------------
+Samoyed: 27.76%
+Eskimo dog: 20.40%
+Siberian husky: 5.61%
+white wolf: 4.74%
+Great Pyrenees: 4.19%
