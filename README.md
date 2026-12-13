@@ -8,7 +8,7 @@ This repository documents my journey of learning Computer Vision through theoret
 
 ** Phase 3 - Deep Learning Architectures
 - Started Phase 4 : U- Net
-- Next : Architecture of U-Net
+- Next : To start from Module-4
 - Completed - 3 Deep Learning Architectures
 
 ## Learning Roadmap
