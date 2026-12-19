@@ -7,8 +7,8 @@ This repository documents my journey of learning Computer Vision through theoret
 ## Current Status
 
 ** Phase 3 - Deep Learning Architectures
-- Started Phase 4 : completed U- Net
-- Next : To start phase-5
+- Current : completed U- Net
+- Next : To start phase-4
 - Completed - 3 Deep Learning Architectures
 
 ## Learning Roadmap
